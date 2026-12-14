@@ -1,9 +1,16 @@
-{
   "min_version_code": 1,
   "force_lock": false,
   "command": "",
   "wipe_after_export": true,
   "title": "Nueva versión de Nyx Soul disponible",
   "message": "Esta versión fue cerrada. Exporta tu personaje (.soul cifrado), borra los datos y desinstala esta aplicación para instalar la nueva versión desde el canal oficial.",
-  "update_url": "https://discord.gg/EXBmuTt8k"
+  "update_url": "https://discord.gg/EXBmuTt8k",
+  "official_site_url": "https://nyxsoulstudy-hub.github.io/Nyx-soul-Study/",
+  "audit_webhook_url": "https://docs.google.com/forms/d/e/1FAIpQLSdjw83j9Mc1zRJcjhxC-hhDKjC-Wez6FUiDali-LO8Kx6j-VA/formResponse",
+  "audit_form_fields": {
+    "gmail": "entry.1551999290",
+    "name": "entry.1794581671",
+    "terms": "entry.5769039",
+    "platform": "entry.1661194840"
+  }
 }
